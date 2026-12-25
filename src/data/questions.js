@@ -1384,6 +1384,23 @@ export const questionsData = {
             ][i]
           }))
         },
+        {
+          id: 'c5_s9', title: '9. Java AI Stack & Modern Practices', category: 'ai_java_stack',
+          tags: ['ai', 'java', 'spring-ai', 'mcp', 'llmops'],
+          questions: Array.from({length: 8}, (_, i) => ({
+            id: `c5_s9_q${i+1}`, index: i+1,
+            text: [
+              'Spring AI và LangChain4j khác nhau thế nào? Bạn chọn framework nào cho dự án Java?',
+              'Structured output là gì? Làm sao bắt LLM trả JSON đúng schema và validate an toàn trong Java?',
+              'Model Context Protocol (MCP) là gì? Khi nào nên expose hệ thống nội bộ qua MCP server?',
+              'Prompt caching là gì? Thiết kế prompt thế nào để tận dụng cache giảm cost và latency?',
+              'Cần chạy LLM trên hàng triệu record (phân loại, trích xuất). Bạn thiết kế batch pipeline thế nào?',
+              'Reasoning model (extended thinking) khác model thường thế nào? Khi nào đáng dùng?',
+              'LLM-as-a-judge là gì? Những pitfall khi dùng LLM để chấm output của LLM?',
+              'Bạn dùng AI coding assistant trong công việc thế nào và kiểm soát chất lượng code do AI sinh ra ra sao?',
+            ][i]
+          }))
+        },
       ]
     },
     // ═══════════════════════════════════════════════════════════
@@ -1468,7 +1485,7 @@ export const questionsData = {
   metadata: {
     totalQuestions: 0, // Will be computed
     totalSections: 0,
-    lastUpdated: '2026-08-26'
+    lastUpdated: '2026-12-20'
   }
 };
 
